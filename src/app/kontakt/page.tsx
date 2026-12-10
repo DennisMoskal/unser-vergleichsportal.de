@@ -321,7 +321,7 @@ export default function KontaktPage() {
               <div>
                 <div className="flex items-center space-x-2 mb-2">
                   <Phone className="h-5 w-5 text-green-600" />
-                  <span>Telefon: +49 172 2058855</span>
+                  <span>Telefon: +49 1520 9226100</span>
                 </div>
                 <p>Erreichbar Montag bis Freitag von 9:00 bis 17:00 Uhr.</p>
               </div>
@@ -380,7 +380,7 @@ export default function KontaktPage() {
             <Button size="lg" className="bg-white text-green-600 hover:bg-gray-100" onClick={() => window.location.href = "mailto:info@unser-vergleichsportal.de"}>
               E-Mail senden
             </Button>
-            <Button size="lg" className="bg-white text-green-600 hover:bg-gray-100" onClick={() => window.location.href = "tel:+491722058855"}>
+            <Button size="lg" className="bg-white text-green-600 hover:bg-gray-100" onClick={() => window.location.href = "tel:+4915209226100"}>
               Jetzt anrufen
             </Button>
           </div>
@@ -668,7 +668,7 @@ export default function KontaktPage() {
               "contactPoint": [
                 {
                   "@type": "ContactPoint",
-                  "telephone": "+491722058855",
+                  "telephone": "+4915209226100",
                   "contactType": "Kundenservice",
                   "email": "info@unser-vergleichsportal.de",
                   "availableLanguage": "Deutsch",
