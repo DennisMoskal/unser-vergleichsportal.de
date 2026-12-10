@@ -269,7 +269,7 @@ export default function CookieRichtliniePage() {
         <div className="container mx-auto max-w-4xl">
           <h1 className="text-3xl sm:text-4xl font-bold mb-6 text-gray-900 text-center">Cookie-Richtlinie</h1>
           <p className="text-lg sm:text-xl text-gray-600 mb-8 text-center">
-            Diese Cookie-Richtlinie erläutert, SmartFinanz unser-vergleichsportl.de Cookies und ähnliche Technologien auf unserer Website verwendet, um Ihnen ein optimales Nutzererlebnis zu bieten und unsere Dienste zu verbessern.
+            Diese Cookie-Richtlinie erläutert, wie SmartFinanz (Inhaber: Dennis Moskal) Cookies und ähnliche Technologien auf unserer Website verwendet, um Ihnen ein optimales Nutzererlebnis zu bieten und unsere Dienste zu verbessern.
           </p>
 
           <Card className="bg-white border-2 hover:border-green-200 transition-shadow hover:shadow-lg mx-auto max-w-2xl">
@@ -278,7 +278,7 @@ export default function CookieRichtliniePage() {
             </CardHeader>
             <CardContent className="text-left text-gray-600 space-y-4">
               <p>
-                Cookies sind kleine Textdateien, die auf Ihrem Gerät (Computer, Smartphone, Tablet) gespeichert werden, wenn Sie unsere Website besuchen. Sie dienen dazu, Ihre Präferenzen zu speichern, die Funktionalität der Website zu verbessern und Analysen durchzuführen. Ähnliche Technologien wie Pixel-Tags oder Local Storage können ebenfalls verwendet werden. Diese Cookie-Richtlinie gilt für die Website der SmartFinanz GmbH, Westpreußenstraße 26, 53119 Bonn, Deutschland, vertreten durch den Geschäftsführer Dennis Moskal.
+                Cookies sind kleine Textdateien, die auf Ihrem Gerät (Computer, Smartphone, Tablet) gespeichert werden, wenn Sie unsere Website besuchen. Sie dienen dazu, Ihre Präferenzen zu speichern, die Funktionalität der Website zu verbessern und Analysen durchzuführen. Ähnliche Technologien wie Pixel-Tags oder Local Storage können ebenfalls verwendet werden. Diese Cookie-Richtlinie gilt für die Website von SmartFinanz – Inhaber: Dennis Moskal, Westpreußenstraße 26, 53119 Bonn, Deutschland.
               </p>
               <p>
                 <strong>Kontakt:</strong><br />
@@ -298,16 +298,13 @@ export default function CookieRichtliniePage() {
               </p>
               <ul className="list-disc pl-5 space-y-2">
                 <li>
-                  <strong>Essentielle Cookies:</strong> Diese Cookies sind notwendig, um die grundlegenden Funktionen der Website bereitzustellen, z. B. Navigation, Zugang zu geschützten Bereichen und Speicherung Ihrer Sitzung. Ohne diese Cookies funktioniert die Website nicht ordnungsgemäß.
+                  <strong>Technisch notwendige Cookies:</strong> Diese Cookies sind erforderlich, um die grundlegenden Funktionen der Website bereitzustellen, z. B. Navigation, Zugang zu geschützten Bereichen und Speicherung Ihrer Sitzung. Ohne diese Cookies funktioniert die Website nicht ordnungsgemäß.
                 </li>
                 <li>
-                  <strong>Funktionale Cookies:</strong> Diese Cookies verbessern die Benutzerfreundlichkeit, indem sie Ihre Präferenzen (z. B. Spracheinstellungen oder Formulareingaben) speichern.
+                  <strong>Analyse- und Statistik-Cookies:</strong> Diese Cookies sammeln anonymisierte Daten über das Nutzerverhalten, um die Leistung und Benutzerfreundlichkeit der Website zu analysieren und zu optimieren.
                 </li>
                 <li>
-                  <strong>Analytische Cookies:</strong> Diese Cookies sammeln anonymisierte Daten über das Nutzerverhalten, um die Leistung und Benutzerfreundlichkeit der Website zu analysieren und zu optimieren (z. B. durch Google Analytics).
-                </li>
-                <li>
-                  <strong>Marketing-Cookies:</strong> Diese Cookies werden verwendet, um personalisierte Werbung anzuzeigen und die Wirksamkeit von Werbekampagnen zu messen. Sie werden nur mit Ihrer ausdrücklichen Zustimmung gesetzt.
+                  <strong>Marketing- und Partner-Tracking-Cookies:</strong> Diese Cookies werden verwendet, um die Wirksamkeit von Werbekampagnen zu messen und die Erfolgsmessung von Partnerprogrammen (Affiliate-Tracking) sicherzustellen. Sie werden nur mit Ihrer ausdrücklichen Zustimmung gesetzt.
                 </li>
               </ul>
             </CardContent>
@@ -323,10 +320,10 @@ export default function CookieRichtliniePage() {
               </p>
               <ul className="list-disc pl-5 space-y-2">
                 <li>
-                  <strong>Google Analytics:</strong> Wird verwendet, um Nutzungsstatistiken zu erstellen und die Website-Leistung zu analysieren. Daten werden anonymisiert verarbeitet. Weitere Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-green-600 hover:underline">Google Datenschutzerklärung</a>.
+                  <strong>Affiliate-Netzwerke und Partnerprogramme:</strong> Auf unserer Website sind Links zu externen Partnerportalen (z. B. CHECK24, Verivox, Tarifcheck, XTB, Vodafone, Awin) eingebunden. Diese Partner setzen Cookies oder Zählpixel, um den Erfolg von Vermittlungen zu messen (Affiliate-Tracking). Wenn Sie über unsere Links einen Vertrag abschließen, erhalten wir eine Provision. Weitere Informationen finden Sie in den Datenschutzerklärungen der jeweiligen Anbieter.
                 </li>
                 <li>
-                  <strong>Partnerprogramme:</strong> Einige unserer Partner setzen Cookies, um den Erfolg von Vermittlungen zu verfolgen (z. B. Affiliate-Cookies), wenn Sie über unsere Plattform Verträge abschließen.
+                  <strong>Analyse-Dienste:</strong> Sofern eingesetzt, verwenden wir Analyse-Tools, um Nutzungsstatistiken zu erstellen und die Website-Leistung zu analysieren. Daten werden anonymisiert verarbeitet.
                 </li>
               </ul>
               <p>
@@ -341,7 +338,10 @@ export default function CookieRichtliniePage() {
             </CardHeader>
             <CardContent className="text-left text-gray-600 space-y-4">
               <p>
-                Beim ersten Besuch unserer Website zeigen wir Ihnen einen Cookie-Banner, der Sie über die Verwendung von Cookies informiert und Ihre Einwilligung einholt. Sie können Ihre Zustimmung zu nicht-essentiellen Cookies (analytische und Marketing-Cookies) verweigern oder jederzeit widerrufen, indem Sie die Cookie-Einstellungen auf unserer Website oder in Ihrem Browser anpassen. Essentielle Cookies werden immer gesetzt, da sie für die Funktionalität der Website erforderlich sind.
+                Beim ersten Besuch unserer Website zeigen wir Ihnen einen Cookie-Banner, der Sie über die Verwendung von Cookies informiert und Ihre Einwilligung einholt. Sie können Ihre Zustimmung zu nicht-essentiellen Cookies (Analyse- und Marketing-Cookies) verweigern oder jederzeit widerrufen, indem Sie die Cookie-Einstellungen auf unserer Website oder in Ihrem Browser anpassen. Technisch notwendige Cookies werden immer gesetzt, da sie für die Funktionalität der Website erforderlich sind.
+              </p>
+              <p>
+                <strong>Widerruf der Einwilligung:</strong> Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen. Nutzen Sie dazu entweder die Cookie-Einstellungen auf unserer Website oder passen Sie die Cookies in Ihren Browsereinstellungen an.
               </p>
               <p>
                 Sie können Cookies auch über Ihre Browsereinstellungen verwalten:
@@ -382,7 +382,7 @@ export default function CookieRichtliniePage() {
             </CardHeader>
             <CardContent className="text-left text-gray-600 space-y-4">
               <p>
-                Die Verarbeitung von Daten durch Cookies erfolgt im Einklang mit der Datenschutz-Grundverordnung (DSGVO) und dem Telekommunikation-Telemedien-Datenschutz-Gesetz (TTDSG). Sie haben folgende Rechte bezüglich Ihrer Daten:
+                Die Verarbeitung von Daten durch Cookies erfolgt im Einklang mit der Datenschutz-Grundverordnung (DSGVO) und dem Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (§ 25 TDDDG). Sie haben folgende Rechte bezüglich Ihrer Daten:
               </p>
               <ul className="list-disc pl-5 space-y-2">
                 <li>Recht auf Auskunft über gespeicherte Daten</li>
@@ -405,7 +405,7 @@ export default function CookieRichtliniePage() {
             <CardContent className="text-left text-gray-600 space-y-4">
               <p>
                 Bei Fragen zur Cookie-Richtlinie oder zur Verarbeitung Ihrer Daten wenden Sie sich bitte an:<br />
-                SmartFinanz<br />
+                SmartFinanz – Inhaber: Dennis Moskal<br />
                 Westpreußenstraße 26<br />
                 53119 Bonn<br />
                 Deutschland<br />
@@ -424,7 +424,7 @@ export default function CookieRichtliniePage() {
                 Wir behalten uns vor, diese Cookie-Richtlinie bei Bedarf anzupassen, z. B. bei Änderungen der gesetzlichen Vorgaben oder der Funktionalität unserer Website. Änderungen werden auf dieser Seite veröffentlicht, und wir informieren Sie über wesentliche Änderungen im Cookie-Banner.
               </p>
               <p>
-                Stand der Cookie-Richtlinie: August 2026
+                Stand der Cookie-Richtlinie: Dezember 2026
               </p>
             </CardContent>
           </Card>
@@ -688,7 +688,7 @@ export default function CookieRichtliniePage() {
           
           <div className="border-t border-gray-800 mt-8 pt-6 text-center">
             <p className="text-base text-gray-400 mb-4">
-              © 2025 SmartFinanz. Alle Rechte vorbehalten. | Finanzvergleich für Versicherungen, Banking, DSL, Strom, Gas & mehr
+              © 2026 SmartFinanz. Alle Rechte vorbehalten. | Finanzvergleich für Versicherungen, Banking, DSL, Strom, Gas & mehr
             </p>
             <Link href="/" aria-label="Zurück zur Startseite">
               <Button 
