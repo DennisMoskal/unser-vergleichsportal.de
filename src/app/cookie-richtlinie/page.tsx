@@ -405,7 +405,7 @@ export default function CookieRichtliniePage() {
             <CardContent className="text-left text-gray-600 space-y-4">
               <p>
                 Bei Fragen zur Cookie-Richtlinie oder zur Verarbeitung Ihrer Daten wenden Sie sich bitte an:<br />
-                SmartFinanz GmbH<br />
+                SmartFinanz<br />
                 Westpreußenstraße 26<br />
                 53119 Bonn<br />
                 Deutschland<br />
@@ -424,7 +424,7 @@ export default function CookieRichtliniePage() {
                 Wir behalten uns vor, diese Cookie-Richtlinie bei Bedarf anzupassen, z. B. bei Änderungen der gesetzlichen Vorgaben oder der Funktionalität unserer Website. Änderungen werden auf dieser Seite veröffentlicht, und wir informieren Sie über wesentliche Änderungen im Cookie-Banner.
               </p>
               <p>
-                Stand der Cookie-Richtlinie: August 2025
+                Stand der Cookie-Richtlinie: August 2026
               </p>
             </CardContent>
           </Card>
