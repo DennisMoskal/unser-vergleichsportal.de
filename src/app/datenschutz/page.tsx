@@ -272,7 +272,7 @@ export default function DatenschutzPage() {
         <link rel="canonical" href="https://unser-vergleichsportal.de/datenschutz" />
         <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Datenschutz bei SmartFinanz unser-vergleichsportal.de April 2026" />
+        <meta property="og:title" content="Datenschutz bei SmartFinanz unser-vergleichsportal.de Dezember 2026" />
         <meta
           property="og:description"
           content="Bei SmartFinanz unser-vergleichsportal.de nehmen wir den Schutz Ihrer persönlichen Daten ernst. Hier erfahren Sie, wie wir Ihre Daten verarbeiten und schützen."
@@ -296,7 +296,7 @@ export default function DatenschutzPage() {
               __html: JSON.stringify({
                 "@context": "https://schema.org",
                 "@type": "WebPage",
-                name: "Datenschutz bei SmartFinanz unser-vergleichsportal.de April 2026",
+                name: "Datenschutz bei SmartFinanz unser-vergleichsportal.de Dezember 2026",
                 description:
                   "Bei SmartFinanz unser-vergleichsportal.de nehmen wir den Schutz Ihrer persönlichen Daten ernst. Hier erfahren Sie, wie wir Ihre Daten verarbeiten und schützen.",
                 url: "https://unser-vergleichsportal.de/datenschutz",
@@ -323,17 +323,23 @@ export default function DatenschutzPage() {
 
               <Card className="bg-white border-2 hover:border-green-200 transition-shadow hover:shadow-lg">
                 <CardHeader>
-                  <CardTitle className="text-2xl sm:text-3xl font-bold">1. Datenschutz auf einen Blick</CardTitle>
+                  <CardTitle className="text-2xl sm:text-3xl font-bold">1. Verantwortlicher</CardTitle>
                 </CardHeader>
                 <CardContent className="text-gray-600 space-y-4">
                   <p>
-                    Wir sind verantwortlich für die Verarbeitung Ihrer Daten und setzen alles daran, Ihre Privatsphäre zu wahren. Diese Datenschutzerklärung informiert Sie über die Erhebung, Verwendung und Speicherung Ihrer personenbezogenen Daten.
+                    Verantwortlich für die Datenverarbeitung auf dieser Website im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
                   </p>
-                  <ul className="list-disc pl-5 space-y-2">
-                    <li>Verantwortlicher: SmartFinanz unser-vergleichsportal.de, Westpreußenstraße 26, 53119 Bonn</li>
-                    <li>Kontakt Datenschutzbeauftragter: info@unser-vergleichsportal.de</li>
-                    <li>Rechtsgrundlage: DSGVO und nationale Datenschutzgesetze</li>
-                  </ul>
+                  <p>
+                    <strong>Dennis Moskal (SmartFinanz)</strong><br />
+                    Westpreußenstraße 26<br />
+                    53119 Bonn<br />
+                    Deutschland<br />
+                    Telefon: <a href="tel:015209226100" className="text-green-600 hover:underline">01520 9226100</a><br />
+                    E-Mail: <a href="mailto:info@unser-vergleichsportal.de" className="text-green-600 hover:underline">info@unser-vergleichsportal.de</a>
+                  </p>
+                  <p>
+                    Diese Datenschutzerklärung informiert Sie über die Erhebung, Verwendung und Speicherung Ihrer personenbezogenen Daten.
+                  </p>
                 </CardContent>
               </Card>
 
@@ -347,9 +353,12 @@ export default function DatenschutzPage() {
                   </p>
                   <ul className="list-disc pl-5 space-y-2">
                     <li><strong>Erfasste Daten:</strong> Name, E-Mail-Adresse, Telefonnummer, finanzielle Daten (bei Anfragen)</li>
-                    <li><strong>Zweck:</strong> Bereitstellung unserer Dienstleistungen, Kundensupport, Marketing (mit Einwilligung)</li>
+                    <li><strong>Zweck:</strong> Bereitstellung unserer Dienstleistungen, Kundensupport</li>
                     <li><strong>Speicherdauer:</strong> Daten werden nur so lange gespeichert, wie es für den Zweck notwendig ist oder gesetzlich vorgeschrieben.</li>
                   </ul>
+                  <p>
+                    <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse).
+                  </p>
                 </CardContent>
               </Card>
 
@@ -362,13 +371,19 @@ export default function DatenschutzPage() {
                     Sie haben folgende Rechte bezüglich Ihrer Daten:
                   </p>
                   <ul className="list-disc pl-5 space-y-2">
-                    <li>Recht auf Auskunft über Ihre gespeicherten Daten</li>
-                    <li>Recht auf Berichtigung oder Löschung Ihrer Daten</li>
-                    <li>Recht auf Einschränkung der Verarbeitung</li>
-                    <li>Recht auf Widerspruch gegen die Verarbeitung</li>
-                    <li>Recht auf Datenübertragbarkeit</li>
-                    <li>Recht, eine Beschwerde bei einer Aufsichtsbehörde einzureichen</li>
+                    <li>Recht auf Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)</li>
+                    <li>Recht auf Berichtigung oder Löschung Ihrer Daten (Art. 16, 17 DSGVO)</li>
+                    <li>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+                    <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</li>
+                    <li><strong>Recht auf Widerspruch gegen die Verarbeitung (Art. 21 DSGVO):</strong> Sie können der Verarbeitung Ihrer Daten jederzeit widersprechen, sofern diese auf einem berechtigten Interesse beruht.</li>
+                    <li><strong>Beschwerderecht bei einer Aufsichtsbehörde (Art. 77 DSGVO):</strong> Sie haben das Recht, sich bei der zuständigen Aufsichtsbehörde zu beschweren.</li>
                   </ul>
+                  <p>
+                    <strong>Zuständige Aufsichtsbehörde:</strong><br />
+                    Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)<br />
+                    Kavalleriestraße 2-4, 40213 Düsseldorf<br />
+                    <a href="https://www.ldi.nrw.de" target="_blank" rel="noopener noreferrer" className="text-green-600 hover:underline">www.ldi.nrw.de</a>
+                  </p>
                   <p>
                     Kontaktieren Sie uns unter <a href="mailto:info@unser-vergleichsportal.de" className="text-green-600 hover:underline">info@unser-vergleichsportal.de</a>, um Ihre Rechte auszuüben.
                   </p>
@@ -384,15 +399,38 @@ export default function DatenschutzPage() {
                     Wir verwenden Cookies, um unsere Website zu verbessern und die Nutzererfahrung zu optimieren. Sie können die Verwendung von Cookies in Ihren Browsereinstellungen deaktivieren.
                   </p>
                   <ul className="list-disc pl-5 space-y-2">
-                    <li><strong>Typen von Cookies:</strong> Essentielle Cookies, Analytische Cookies (z. B. Google Analytics)</li>
+                    <li><strong>Typen von Cookies:</strong> Technisch notwendige Cookies, Analyse- und Statistik-Cookies, Marketing- und Partner-Tracking-Cookies</li>
                     <li><strong>Einwilligung:</strong> Sie können der Nutzung zustimmen oder ablehnen (Cookie-Banner).</li>
+                    <li><strong>Rechtsgrundlage:</strong> § 25 TDDDG (Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz) sowie Art. 6 Abs. 1 lit. a DSGVO für nicht-essentielle Cookies.</li>
                   </ul>
+                  <p>
+                    Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, indem Sie die Cookie-Einstellungen auf unserer Website oder in Ihrem Browser anpassen.
+                  </p>
                 </CardContent>
               </Card>
 
               <Card className="bg-white border-2 hover:border-green-200 transition-shadow hover:shadow-lg mt-8">
                 <CardHeader>
-                  <CardTitle className="text-2xl sm:text-3xl font-bold">5. Datensicherheit</CardTitle>
+                  <CardTitle className="text-2xl sm:text-3xl font-bold">5. Partnerprogramme und externe Links</CardTitle>
+                </CardHeader>
+                <CardContent className="text-gray-600 space-y-4">
+                  <p>
+                    Auf unserer Website sind Links zu externen Partnerportalen eingebunden (z. B. CHECK24, Verivox, Tarifcheck, XTB, Vodafone, Awin). Wenn Sie auf einen solchen Link klicken, werden Sie auf die Website des jeweiligen Anbieters weitergeleitet.
+                  </p>
+                  <ul className="list-disc pl-5 space-y-2">
+                    <li><strong>Datenübertragung bei Klick:</strong> Beim Klick auf einen Partner-Link werden Ihre IP-Adresse und die Referrer-URL (die Seite, von der Sie kommen) an den jeweiligen Anbieter übertragen.</li>
+                    <li><strong>Zählpixel:</strong> Einige Partner setzen Zählpixel oder Cookies, um den Erfolg von Vermittlungen zu messen (Affiliate-Tracking).</li>
+                    <li><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Erfolgsmessung) bzw. Art. 6 Abs. 1 lit. a DSGVO (Einwilligung, soweit erforderlich).</li>
+                  </ul>
+                  <p>
+                    Diese Drittanbieter unterliegen ihren eigenen Datenschutzrichtlinien. Wir empfehlen, diese zu lesen, um mehr über deren Datenverarbeitung zu erfahren.
+                  </p>
+                </CardContent>
+              </Card>
+
+              <Card className="bg-white border-2 hover:border-green-200 transition-shadow hover:shadow-lg mt-8">
+                <CardHeader>
+                  <CardTitle className="text-2xl sm:text-3xl font-bold">6. Datensicherheit</CardTitle>
                 </CardHeader>
                 <CardContent className="text-gray-600 space-y-4">
                   <p>
@@ -404,6 +442,10 @@ export default function DatenschutzPage() {
                   </div>
                 </CardContent>
               </Card>
+
+              <p className="text-sm text-gray-500 mt-8 text-center">
+                Stand der Datenschutzerklärung: Dezember 2026
+              </p>
             </div>
           </section>
 
