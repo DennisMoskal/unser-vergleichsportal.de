@@ -265,17 +265,17 @@ export default function ImpressumPage() {
       <Head>
         <title>Impressum - SmartFinanz unser-vergleichsportal.de</title>
         <meta name="description" content="Gemäß § 5 Telemediengesetz (TMG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung." />
-        <meta name="keywords" content="Impressum, SmartFinanz unser-vergleichsportal.de, Telemediengesetz, Unternehmensangaben, Kontakt" />
+        <meta name="keywords" content="Impressum, SmartFinanz unser-vergleichsportal.de, Telemediengesetz,Digitale-Dienste-Gesetz (DDG), Unternehmensangaben, Kontakt" />
         <link rel="canonical" href="https://unser-vergleichsportal.de/impressum" />
         <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Impressum - SmartFinanz unser-vergleichsportal.de April 2026" />
-        <meta property="og:description" content="Gemäß § 5 Telemediengesetz (TMG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung." />
+        <meta property="og:description" content="Gemäß Digitale-Dienste-Gesetz (DDG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung." />
         <meta property="og:url" content="https://unser-vergleichsportal.de/impressum" />
         <meta property="og:site_name" content="Unser-Vergleichsportal.de" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Impressum - SmartFinanz unser-vergleichsportal.de | Unternehmensangaben" />
-        <meta name="twitter:description" content="Gemäß § 5 Telemediengesetz (TMG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung." />
+        <meta name="twitter:description" content="Gemäß Digitale-Dienste-Gesetz (DDG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung." />
         <meta name="format-detection" content="telephone=no" />
       </Head>
 
@@ -289,7 +289,7 @@ export default function ImpressumPage() {
                 "@context": "https://schema.org",
                 "@type": "WebPage",
                 name: "Impressum - SmartFinanz unser-vergleichsportal.de April 2026",
-                description: "Gemäß § 5 Telemediengesetz (TMG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung.",
+                description: "Gemäß Digitale-Dienste-Gesetz (DDG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung.",
                 url: "https://unser-vergleichsportal.de/impressum",
                 keywords: [
                   "Impressum",
@@ -311,7 +311,7 @@ export default function ImpressumPage() {
                 Impressum
               </h1>
               <p className="text-base sm:text-lg lg:text-xl text-gray-600 mb-6 sm:mb-8 text-center px-2">
-                Gemäß § 5 Telemediengesetz (TMG) und anderen gesetzlichen Vorgaben stellen wir Ihnen nachfolgend alle erforderlichen Angaben über unser Unternehmen transparent zur Verfügung.
+                Gemäß Digitale-Dienste-Gesetz (DDG) und anderen gesetzlichen Vorgaben stellen wir Ihnen nachfolgend alle erforderlichen Angaben über unser Unternehmen transparent zur Verfügung.
               </p>
 
               <Card className="bg-white border-2 hover:border-green-200 transition-shadow hover:shadow-lg mx-auto max-w-2xl mb-6 sm:mb-8">
@@ -334,7 +334,7 @@ export default function ImpressumPage() {
                   </p>
                   <p>
                     <strong>Kontakt:</strong><br />
-                    Telefon: <a href="tel:01722058855" className="text-green-600 hover:underline break-all">0172 2058855</a><br />
+                    Telefon: <a href="tel:015209226100" className="text-green-600 hover:underline break-all">01520 9226100</a><br />
                     E-Mail: <a href="mailto:info@unser-vergleichsportal.de" className="text-green-600 hover:underline break-all">info@unser-vergleichsportal.de</a>
                   </p>
                   <p>
@@ -436,7 +436,7 @@ export default function ImpressumPage() {
                 Impressum
               </h2>
               <p className="text-base sm:text-lg lg:text-xl mb-6 sm:mb-8 text-green-100">
-                Gemäß § 5 Telemediengesetz (TMG) und anderen gesetzlichen Vorgaben stellen wir Ihnen nachfolgend alle erforderlichen Angaben über unser Unternehmen transparent zur Verfügung.
+                Gemäß Digitale-Dienste-Gesetz (DDG) und anderen gesetzlichen Vorgaben stellen wir Ihnen nachfolgend alle erforderlichen Angaben über unser Unternehmen transparent zur Verfügung.
               </p>
               <Link href="/kontakt" aria-label="Kontakt aufnehmen">
                 <Button className="bg-white text-green-600 hover:bg-gray-100">
