@@ -264,8 +264,8 @@ export default function ImpressumPage() {
     <>
       <Head>
         <title>Impressum - SmartFinanz unser-vergleichsportal.de</title>
-        <meta name="description" content="Gemäß § 5 Telemediengesetz (TMG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung." />
-        <meta name="keywords" content="Impressum, SmartFinanz unser-vergleichsportal.de, Telemediengesetz,Digitale-Dienste-Gesetz (DDG), Unternehmensangaben, Kontakt" />
+        <meta name="description" content="Gemäß § 5 Digitale-Dienste-Gesetz (DDG) stellen wir Ihnen alle erforderlichen Angaben über SmartFinanz unser-vergleichsportal.de transparent zur Verfügung." />
+        <meta name="keywords" content="Impressum, SmartFinanz unser-vergleichsportal.de, Digitale-Dienste-Gesetz (DDG), Unternehmensangaben, Kontakt" />
         <link rel="canonical" href="https://unser-vergleichsportal.de/impressum" />
         <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
         <meta property="og:type" content="website" />
@@ -294,7 +294,7 @@ export default function ImpressumPage() {
                 keywords: [
                   "Impressum",
                   "SmartFinanz unser-vergleichsportal.de",
-                  "Telemediengesetz",
+                  "Digitale-Dienste-Gesetz",
                   "Unternehmensangaben",
                   "Kontakt"
                 ]
@@ -323,14 +323,10 @@ export default function ImpressumPage() {
                 <CardContent className="text-left text-gray-600 space-y-3 sm:space-y-4 text-sm sm:text-base">
                   <p>
                     <strong>SmartFinanz unser-vergleichsportal.de</strong><br />
+                    Inhaber: Dennis Moskal<br />
                     Westpreußenstraße 26<br />
                     53119 Bonn<br />
                     Deutschland
-                  </p>
-                  <p>
-                    <strong>Geschäftsführer:</strong> Dennis Moskal<br />
-                    <strong>Handelsregister-NR:</strong>HRB 51842<br />
-                    <strong>Umsatzsteuer-ID:</strong> DE653 137 630 (gemäß § 27a Umsatzsteuergesetz)
                   </p>
                   <p>
                     <strong>Kontakt:</strong><br />
@@ -354,7 +350,7 @@ export default function ImpressumPage() {
                 </CardHeader>
                 <CardContent className="text-left text-gray-600 space-y-3 sm:space-y-4 text-sm sm:text-base">
                   <p>
-                    Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+                    Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
                   </p>
                   <p>
                     Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
@@ -383,7 +379,7 @@ export default function ImpressumPage() {
                 </CardHeader>
                 <CardContent className="text-left text-gray-600 space-y-3 sm:space-y-4 text-sm sm:text-base">
                   <p>
-                    Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit, die Sie unter <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer" className="text-green-600 hover:underline break-all">https://ec.europa.eu/consumers/odr</a> finden. Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nicht bereit.
+                    Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).
                   </p>
                   <p>
                     Für Beschwerden oder Anliegen wenden Sie sich bitte an unsere oben angegebene Kontaktadresse oder per E-Mail an <a href="mailto:info@unser-vergleichsportal.de" className="text-green-600 hover:underline break-all">info@unser-vergleichsportal.de</a>.
@@ -414,7 +410,7 @@ export default function ImpressumPage() {
               <Card className="bg-white border-2 hover:border-green-200 transition-shadow hover:shadow-lg mx-auto max-w-2xl">
                 <CardHeader>
                   <CardTitle className="text-xl sm:text-2xl lg:text-3xl font-bold text-center">
-                    Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
+                    Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="text-left text-gray-600 space-y-3 sm:space-y-4 text-sm sm:text-base">
