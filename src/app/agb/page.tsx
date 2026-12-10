@@ -334,7 +334,7 @@ export default function AgbPage() {
                   </p>
                   <p>
                     <strong>Kontakt:</strong><br />
-                    Telefon: <a href="tel:01722058855" className="text-green-600 hover:underline">0172 2058855</a><br />
+                    Telefon: <a href="tel:015209226100" className="text-green-600 hover:underline">01520 9226100</a><br />
                     E-Mail: <a href="mailto:info@unser-vergleichsportal.de" className="text-green-600 hover:underline">info@unser-vergleichsportal.de</a>
                   </p>
                 </CardContent>
