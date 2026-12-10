@@ -329,8 +329,8 @@ export default function ImpressumPage() {
                   </p>
                   <p>
                     <strong>Geschäftsführer:</strong> Dennis Moskal<br />
-                    <strong>Handelsregister:</strong> Einzusehen bei Amtsgericht Bonn<br />
-                    <strong>Umsatzsteuer-ID:</strong> DE61479320456 (gemäß § 27a Umsatzsteuergesetz)
+                    <strong>Handelsregister-NR:</strong>HRB 51842<br />
+                    <strong>Umsatzsteuer-ID:</strong> DE653 137 630 (gemäß § 27a Umsatzsteuergesetz)
                   </p>
                   <p>
                     <strong>Kontakt:</strong><br />
